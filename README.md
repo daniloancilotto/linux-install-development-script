@@ -47,7 +47,7 @@ curl -H 'Cache-Control: no-cache' -sSL https://raw.githubusercontent.com/daniloa
 - Git - Latest (Repository)
 - Maven - Latest (Repository)
 - [Node.js - Latest (Repository)](https://github.com/nodesource/distributions)
-- [DBeaver - 26.2.5 (Dpkg)](https://dbeaver.io/download/)
+- [DBeaver - 26.3.0 (Dpkg)](https://dbeaver.io/download/)
   - Menu
     - ~/.local/share/applications/dbeaver-ce.desktop
 - Docker - Latest (Repository)
@@ -61,7 +61,7 @@ curl -H 'Cache-Control: no-cache' -sSL https://raw.githubusercontent.com/daniloa
     - Volume Prune
     - Image Prune
 - MySQL Client - Latest (Repository)
-- [MySQL Workbench - 26.10.0 (Dpkg)](https://dev.mysql.com/downloads/workbench/)
+- [MySQL Workbench - 26.10.0.1 (Dpkg)](https://dev.mysql.com/downloads/workbench/)
 - [Google Chrome - Latest (Dpkg)](https://www.google.com/chrome/)
 - [Postman - Latest (Portable)](https://www.postman.com/downloads/)
   - Menu
