@@ -4,7 +4,7 @@ system_release="`lsb_release -sr`"
 system_architecture="`uname -m`"
 
 echo "INSTALL DEVELOPMENT APPS (UBUNTU)"
-echo "Version: 2026.12.01-1410"
+echo "Version: 2026.12.04-1020"
 echo "Author: Danilo Ancilotto"
 echo "System: $system"
 echo "Architecture: $system_architecture"
@@ -233,6 +233,9 @@ then
 else
   echo "$root_app_name is already installed"
 fi
+
+printLine "PostgreSQL Client"
+sudo apt install postgresql-client -y
 
 printLine "Google Chrome"
 if [ -z "`google-chrome --version`" ]

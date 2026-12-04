@@ -62,6 +62,7 @@ curl -H 'Cache-Control: no-cache' -sSL https://raw.githubusercontent.com/daniloa
     - Image Prune
 - MySQL Client - Latest (Repository)
 - [MySQL Workbench - 26.10.0.1 (Dpkg)](https://dev.mysql.com/downloads/workbench/)
+- PostgreSQL Client - Latest (Repository)
 - [Google Chrome - Latest (Dpkg)](https://www.google.com/chrome/)
 - [Postman - Latest (Portable)](https://www.postman.com/downloads/)
   - Menu
